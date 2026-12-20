@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExploreX | Contact Us</title>
+    <link rel="stylesheet" href="./contact.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ExploreX</div>
+        <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./destination.html">Destinations</a></li>
+            <li><a href="./gallary.html">Gallery</a></li>
+            <li><a href="./package.html">Packages</a></li>
+            <li><a href="./booking.html">Booking</a></li>
+            <li><a href="./contact.html" class="active">Contact</a></li>
+            <li><a href="./aboutus.html">About Us</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Contact Us</h1>
+        <p>We’d love to hear from you! Reach out with questions, bookings, or feedback.</p>
+    </header>
+
+    <section class="contact-section">
+        <div class="contact-form">
+            <h2>Send a Message</h2>
+            <form id="contactForm">
+                <input type="text" name="name" aria-label="Your Name" placeholder="Your Name" required />
+                <input type="email" name="email" aria-label="Your Email" placeholder="Your Email" required />
+                <textarea name="message" aria-label="Your Message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+                <p class="form-status" id="formStatus" aria-live="polite"></p>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>Reach Us</h2>
+            <p><strong>Email:</strong> support@explorex.com</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Address:</strong> ExploreX HQ, Pune, Maharashtra, India</p>
+            <p><strong>Hours:</strong> Mon–Sat, 9:00 AM – 6:00 PM</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 ExploreX Travel Agency. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const status = document.getElementById("formStatus");
+            status.textContent = "Thank you for contacting us! We will get back to you soon.";
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

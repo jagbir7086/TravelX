@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExploreX | Packages</title>
+    <link rel="stylesheet" href="./package.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ExploreX</div>
+        <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./destination.html">Destinations</a></li>
+            <li><a href="./gallary.html">Gallery</a></li>
+            <li><a href="./package.html" class="active">Packages</a></li>
+            <li><a href="./booking.html">Booking</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./aboutus.html">About Us</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Book Your Adventure</h1>
+        <p>Fill out the form below to start your journey with ExploreX</p>
+    </header>
+
+    <section class="booking-section">
+        <form class="booking-form" id="packageForm">
+            <h2>Travel Booking Form</h2>
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+            <label for="destination">Destination</label>
+            <select id="destination" name="destination" required>
+                <option value="">Select a destination</option>
+                <option value="paris">Paris, France</option>
+                <option value="bali">Bali, Indonesia</option>
+                <option value="tokyo">Tokyo, Japan</option>
+                <option value="newyork">New York, USA</option>
+                <option value="manali">Manali, India</option>
+                <option value="kerala">Kerala, India</option>
+            </select>
+
+            <label for="groupType">Travel Type</label>
+            <select id="groupType" name="groupType" required>
+                <option value="">Select group type</option>
+                <option value="solo">Solo Traveler</option>
+                <option value="couple">Couple</option>
+                <option value="family">Family</option>
+                <option value="group">Group</option>
+            </select>
+
+            <label for="date">Travel Date</label>
+            <input type="date" id="date" name="date" required />
+
+            <label for="travelers">Number of Travelers</label>
+            <input type="number" id="travelers" name="travelers" min="1" max="20" required />
+
+            <label for="notes">Special Requests</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Any preferences or notes?"></textarea>
+
+            <button type="submit">Submit Booking</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 ExploreX Travel Agency. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById("packageForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const status = document.getElementById("formStatus");
+            status.textContent = "Thank you! Your package booking request has been received.";
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
